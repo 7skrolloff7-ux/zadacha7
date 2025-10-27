@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<?import javafx.geometry.Insets?>
+<VBox alignment="CENTER" spacing="10" styleClass="vbox" xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.electricengineering.controllers.HistoryController">
+    <padding>
+        <Insets top="20" right="20" bottom="20" left="20"/>
+    </padding>
+    <Label text="История" styleClass="title"/>
+    <ListView fx:id="historyListView" prefHeight="200" prefWidth="300"/>
+    <Button text="Назад" onAction="#backToMain" styleClass="button"/>
+</VBox>

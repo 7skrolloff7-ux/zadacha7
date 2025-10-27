@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.*?>
+
+<VBox alignment="CENTER" spacing="10" styleClass="vbox" xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.electricengineering.controllers.OhmController">
+    <padding>
+        <Insets top="20" right="20" bottom="20" left="20"/>
+    </padding>
+    <Label text="Калькулятор Закона Ома" styleClass="title"/>
+    <HBox spacing="10">
+        <Label text="Напряжение (V):" styleClass="label"/>
+        <TextField fx:id="voltageField" promptText="Введите напряжение" styleClass="text-field"/>
+    </HBox>
+    <HBox spacing="10">
+        <Label text="Ток (I):" styleClass="label"/>
+        <TextField fx:id="currentField" promptText="Введите ток" styleClass="text-field"/>
+    </HBox>
+    <Button text="Рассчитать Сопротивление" onAction="#calculateResistance" styleClass="button"/>
+    <Label fx:id="resultLabel" text="" styleClass="label"/>
+    <Button text="Сохранить" onAction="#saveCalculation" styleClass="button"/>
+    <Button text="Назад" onAction="#backToMain" styleClass="button"/>
+</VBox>

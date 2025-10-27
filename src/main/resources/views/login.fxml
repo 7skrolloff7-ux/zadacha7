@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.*?>
+
+<VBox alignment="CENTER" spacing="20" styleClass="vbox" xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.electricengineering.controllers.LoginController">
+    <padding>
+        <Insets top="20" right="20" bottom="20" left="20"/>
+    </padding>
+    <Label text="Вход" styleClass="title"/>
+    <TextField fx:id="usernameField" promptText="Имя пользователя" styleClass="text-field"/>
+    <PasswordField fx:id="passwordField" promptText="Пароль" styleClass="text-field"/>
+    <HBox spacing="10">
+        <Button text="Войти" onAction="#handleLogin" styleClass="button"/>
+        <Button text="Регистрация" onAction="#switchToRegister" styleClass="button"/>
+    </HBox>
+</VBox>

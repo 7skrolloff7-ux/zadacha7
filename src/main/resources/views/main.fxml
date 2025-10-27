@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.*?>
+
+<VBox alignment="CENTER" spacing="10" styleClass="vbox" xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.electricengineering.controllers.MainController">
+    <padding>
+        <Insets top="20" right="20" bottom="20" left="20"/>
+    </padding>
+    <Button text="Калькулятор Закона Ома" onAction="#openOhmsLaw" styleClass="button"/>
+    <Button text="Калькулятор Делителя Напряжения" onAction="#openVoltageDivider" styleClass="button"/>
+    <Button text="Просмотр Истории" onAction="#openHistory" styleClass="button"/>
+    <Button text="Выход" onAction="#handleLogout" styleClass="button"/>
+</VBox>

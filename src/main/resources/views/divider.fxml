@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.*?>
+
+<VBox alignment="CENTER" spacing="10" styleClass="vbox" xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.electricengineering.controllers.DividerController">
+    <padding>
+        <Insets top="20" right="20" bottom="20" left="20"/>
+    </padding>
+    <Label text="Калькулятор Делителя Напряжения" styleClass="title"/>
+    <HBox spacing="10">
+        <Label text="Входное Напряжение (Vin):" styleClass="label"/>
+        <TextField fx:id="inputVoltageField" promptText="Введите Vin" styleClass="text-field"/>
+    </HBox>
+    <HBox spacing="10">
+        <Label text="Сопротивление 1 (R1):" styleClass="label"/>
+        <TextField fx:id="resistance1Field" promptText="Введите R1" styleClass="text-field"/>
+    </HBox>
+    <HBox spacing="10">
+        <Label text="Сопротивление 2 (R2):" styleClass="label"/>
+        <TextField fx:id="resistance2Field" promptText="Введите R2" styleClass="text-field"/>
+    </HBox>
+    <Button text="Рассчитать Выходное Напряжение" onAction="#calculateVoltage" styleClass="button"/>
+    <Label fx:id="resultLabel" text="" styleClass="label"/>
+    <Button text="Сохранить" onAction="#saveCalculation" styleClass="button"/>
+    <Button text="Назад" onAction="#backToMain" styleClass="button"/>
+</VBox>
